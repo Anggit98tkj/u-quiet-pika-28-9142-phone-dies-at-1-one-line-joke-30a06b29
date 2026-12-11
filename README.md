@@ -14,7 +14,7 @@ The joke: a phone at 1% dims its lights, slows to a crawl, and dies mid-text wit
 python3 main.py
 ```
 
-This writes the joke to `/output/entry.txt` (one line, 105 characters, UTF-8).
+This writes the joke to `/output/entry.txt` (one line, 111 characters, UTF-8).
 
 ## License
 

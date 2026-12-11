@@ -6,7 +6,7 @@ battery to /output/entry.txt (1-140 characters, UTF-8).
 
 from pathlib import Path
 
-JOKE = "At 1%, my phone dimmed the lights, slowed to a crawl, and died mid-text saying 'tell my charger I loved—'"
+JOKE = "At 1%, my phone dimmed the lights, slowed to a crawl, and died mid-text, whispering, 'tell my charger I loved—'"
 
 
 def main() -> None:
